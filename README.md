@@ -17,7 +17,7 @@
 <p align="center">
   <a href="mailto:Anmoldube15@gmail.com"><img src="https://img.shields.io/badge/Gmail-EA4335?style=for-the-badge&logo=gmail&logoColor=white" /></a>
   <a href="https://www.linkedin.com/in/anmoldube"><img src="https://img.shields.io/badge/LinkedIn-4285F4?style=for-the-badge&logo=linkedin&logoColor=white" /></a>
-  <a href="https://anmoldube.github.io"><img src="https://img.shields.io/badge/Portfolio-34A853?style=for-the-badge&logo=googlechrome&logoColor=white" /></a>
+  <a href="https://anmoldube.netlify.app/"><img src="https://img.shields.io/badge/Portfolio-34A853?style=for-the-badge&logo=googlechrome&logoColor=white" /></a>
   <a href="https://leetcode.com/"><img src="https://img.shields.io/badge/LeetCode-F9AB00?style=for-the-badge&logo=leetcode&logoColor=white" /></a>
   <img src="https://komarev.com/ghpvc/?username=Anmoldube&label=Views&color=4285F4&style=for-the-badge" alt="Profile views" />
 </p>
