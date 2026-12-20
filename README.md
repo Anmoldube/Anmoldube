@@ -2,7 +2,7 @@
 <!-- Put this file + the /assets folder in your profile repo: github.com/Anmoldube/Anmoldube -->
 
 <p align="center">
-  <img src="assets/header.svg" alt="Anmol Dube - Software Engineer" width="100%" />
+  <img src="header.svg" alt="Anmol Dube - Software Engineer" width="100%" />
 </p>
 
 <p align="center">
